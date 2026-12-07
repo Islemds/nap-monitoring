@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Evaluation of NAP-based approaches for monitoring Neural Network classifiers"
+authors:
+  - family-names: Touati
+    given-names: Islem
+    affiliation: "Univ. Gustave Eiffel, COSYS-ESTAS"
+  - family-names: Boussif
+    given-names: Abderraouf
+    affiliation: "Univ. Gustave Eiffel, COSYS-ESTAS"
+repository-code: "https://github.com/Islemds/nap-monitoring"
+license: MIT
+preferred-citation:
+  type: conference-paper
+  title: "Evaluation of NAP-based approaches for monitoring Neural Network classifiers"
+  authors:
+    - family-names: Touati
+      given-names: Islem
+    - family-names: Boussif
+      given-names: Abderraouf
+  collection-title: "2026 International Conference on Control, Decision and Information Technologies (CoDIT)"
+  year: 2026

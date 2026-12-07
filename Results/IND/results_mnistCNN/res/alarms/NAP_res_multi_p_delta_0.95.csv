@@ -1,0 +1,9 @@
+p_rate,0.8
+Number Of Images,10000
+Number of Misclassification,83
+All alarms,63
+Correct alarms,34
+correct reclassification,27
+False alarms,29
+Missed alarms,49
+Correct no alarms,9888

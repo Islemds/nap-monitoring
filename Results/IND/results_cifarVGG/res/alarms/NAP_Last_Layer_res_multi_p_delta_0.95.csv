@@ -1,0 +1,9 @@
+p_rate,0.1,0.2,0.3,0.5,0.8,0.9
+Number Of Images,10000,10000,10000,10000,10000,10000
+Number of Misclassification,820,820,820,820,820,820
+All alarms,107,103,96,86,78,71
+Correct alarms,62,58,54,48,44,42
+correct reclassification,45,41,38,33,30,29
+False alarms,45,45,42,38,34,29
+Missed alarms,758,762,766,772,776,778
+Correct no alarms,9135,9135,9138,9142,9146,9151

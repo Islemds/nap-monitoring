@@ -1,0 +1,2 @@
+classe_closest,nb_images,sim_moyenne,sim_5e_percentile,noise_moyenne,noise_95e_percentile
+5,1000,0.993,0.971,0.133,0.144

@@ -1,0 +1,2 @@
+monitor_type,delta,p_rate,total_IND,total_OOD,nb_images_ood,nb_images_ood_bien_detectees_comme_ood,nb_images_ood_non_detectees_comme_ood,nb_images_ind,nb_images_ind_bien_detectees_comme_ind,nb_images_ind_non_detectees_comme_ind,nb_images_ind_rejetees_comme_ood,nb_images_ind_acceptees_mais_mal_classees,TP,TN,FP,FN,Accuracy,Precision,Recall,F1_score,Specificity,FPR,MCC
+nap_last_layer,0.9,0.1,10000,26032,26032,21152,4880,10000,8022,1978,1788,190,21152,8022,1978,4880,0.8096691829484902,0.914483354950281,0.8125384142593731,0.8605020137504577,0.8022,0.1978,0.5741531940004236
