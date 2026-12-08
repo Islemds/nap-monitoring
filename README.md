@@ -223,9 +223,17 @@ If you use this code, please cite:
 
 ## License
 
-This project is released under the MIT License. See [LICENSE](LICENSE).
+[![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc/4.0/)
+
+This project is licensed under the [Creative Commons Attribution-NonCommercial 4.0 International License](https://creativecommons.org/licenses/by-nc/4.0/) (CC BY-NC 4.0).
+You are free to use, share and adapt this code for **non-commercial purposes**, provided that you give appropriate credit by citing the paper.
+For commercial use, please contact the authors. See [LICENSE](LICENSE) for details.
 
 ## Contact
 
-Islem Touati — islem.touati@univ-eiffel.fr
-Univ. Gustave Eiffel, COSYS-ESTAS, Villeneuve d'Ascq, France
+## Contact
+
+- **Islem Touati**: PhD Student, Univ. Gustave Eiffel, COSYS-ESTAS — islem.touati@univ-eiffel.fr
+- **Abderraouf Boussif**: Research Associate, Univ. Gustave Eiffel, COSYS-ESTAS — abderraouf.boussif@univ-eiffel.fr
+
+Univ. Gustave Eiffel, COSYS-ESTAS, 20 rue Élisée Reclus, F-59666 Villeneuve d'Ascq, France

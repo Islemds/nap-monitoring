@@ -9,7 +9,7 @@ authors:
     given-names: Abderraouf
     affiliation: "Univ. Gustave Eiffel, COSYS-ESTAS"
 repository-code: "https://github.com/Islemds/nap-monitoring"
-license: MIT
+license: CC-BY-NC-4.0
 preferred-citation:
   type: conference-paper
   title: "Evaluation of NAP-based approaches for monitoring Neural Network classifiers"
