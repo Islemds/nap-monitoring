@@ -3,8 +3,12 @@
 Official code for the paper:
 
 > **Evaluation of NAP-based approaches for monitoring Neural Network classifiers**
+>
 > Islem Touati, Abderraouf Boussif — Univ. Gustave Eiffel, COSYS-ESTAS
+>
 > *International Conference on Control, Decision and Information Technologies (CoDIT 2026)*
+>
+> [![DOI](https://img.shields.io/badge/DOI-10.1109%2FCoDIT70676.2026.11631093-blue)](https://doi.org/10.1109/CoDIT70676.2026.11631093)
 
 This repository implements and evaluates three runtime monitors for CNN image classifiers. All of them rely on **Neural Activation Patterns (NAP)**, i.e. the active/inactive states of hidden neurons for a given input.
 
@@ -209,31 +213,28 @@ See the paper for the full tables and the discussion.
 ---
 
 ## Citation
-
+ 
 If you use this code, please cite:
-
+ 
 ```bibtex
 @inproceedings{touati2026nap,
   title     = {Evaluation of {NAP}-based approaches for monitoring Neural Network classifiers},
   author    = {Touati, Islem and Boussif, Abderraouf},
   booktitle = {2026 International Conference on Control, Decision and Information Technologies (CoDIT)},
-  year      = {2026}
+  year      = {2026},
+  doi       = {10.1109/CoDIT70676.2026.11631093}
 }
 ```
-
+ 
 ## License
 
 [![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc/4.0/)
 
-This project is licensed under the [Creative Commons Attribution-NonCommercial 4.0 International License](https://creativecommons.org/licenses/by-nc/4.0/) (CC BY-NC 4.0).
-You are free to use, share and adapt this code for **non-commercial purposes**, provided that you give appropriate credit by citing the paper.
-For commercial use, please contact the authors. See [LICENSE](LICENSE) for details.
-
+This work is licensed under the [Creative Commons Attribution-NonCommercial 4.0 International License](https://creativecommons.org/licenses/by-nc/4.0/) (CC BY-NC 4.0).
+ 
 ## Contact
-
-## Contact
-
+ 
 - **Islem Touati**: PhD Student, Univ. Gustave Eiffel, COSYS-ESTAS — islem.touati@univ-eiffel.fr
 - **Abderraouf Boussif**: Research Associate, Univ. Gustave Eiffel, COSYS-ESTAS — abderraouf.boussif@univ-eiffel.fr
-
+ 
 Univ. Gustave Eiffel, COSYS-ESTAS, 20 rue Élisée Reclus, F-59666 Villeneuve d'Ascq, France
